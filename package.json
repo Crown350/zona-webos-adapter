@@ -1,0 +1,28 @@
+{
+  "name": "zona-webos-adapter",
+  "version": "1.1.8",
+  "private": true,
+  "license": "MIT",
+  "description": "Unofficial LG webOS compatibility adapter and local HLS streaming service",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Crown350/zona-webos-adapter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Crown350/zona-webos-adapter/issues"
+  },
+  "homepage": "https://github.com/Crown350/zona-webos-adapter#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "python scripts/check.py",
+    "test:built": "python scripts/check.py --built",
+    "vendor": "python scripts/fetch_vendor.py",
+    "stage": "python scripts/stage.py",
+    "build": "python scripts/package.py"
+  },
+  "devDependencies": {
+    "@webos-tools/cli": "3.2.6"
+  }
+}

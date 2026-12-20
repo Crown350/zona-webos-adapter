@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "recorded_at": "2026-10-31",
+  "resources": [
+    {
+      "url": "https://msx.zona.ms/assets/index-BKz5xw52.css",
+      "file": "index-BKz5xw52.css",
+      "bytes": 39874,
+      "sha256": "d567f8ac7a5ce49e72cbcc6827dd2978e7dd3df7b379c18a5fbeb4b629fee015",
+      "type": "text/css",
+      "role": "catalog-asset"
+    },
+    {
+      "url": "https://msx.zona.ms/assets/index-Cpjlhl1y.js",
+      "file": "index-Cpjlhl1y.js",
+      "bytes": 712319,
+      "sha256": "dc45699bcbfbb1eeba31c56b3d25776a2429203efbd8c0beec6f03723416a0dc",
+      "type": "application/javascript",
+      "role": "catalog-asset"
+    },
+    {
+      "url": "https://msx.zona.ms/assets/index-legacy-CuxpQadQ.js",
+      "file": "index-legacy-CuxpQadQ.js",
+      "bytes": 791329,
+      "sha256": "f41602fbed51545c6ff86863ca6fb4c45fc391843e1272c3faae4eb3b853e7e5",
+      "type": "application/javascript",
+      "role": "catalog-asset"
+    },
+    {
+      "url": "https://msx.zona.ms/assets/polyfills-RYzY1eUO.js",
+      "file": "polyfills-RYzY1eUO.js",
+      "bytes": 55708,
+      "sha256": "968b911d828b014748a92fe64801b4706624c9bc8759a7bd393655721a632ab7",
+      "type": "application/javascript",
+      "role": "catalog-asset"
+    },
+    {
+      "url": "https://msx.zona.ms/assets/polyfills-legacy-55LEr-9n.js",
+      "file": "polyfills-legacy-55LEr-9n.js",
+      "bytes": 130654,
+      "sha256": "07ece29d01a5a5457fc907ac28f8a2a987a5be633f9d21b1062e4f0950731d6c",
+      "type": "application/javascript",
+      "role": "catalog-asset"
+    },
+    {
+      "url": "https://msx.zona.ms/assets/site.webmanifest",
+      "file": "site.webmanifest",
+      "bytes": 434,
+      "sha256": "4f9055bccc53624c860d9c5cf0358ce269be78a29489ff136b0e6569b5e9adfa",
+      "type": "application/octet-stream",
+      "role": "catalog-asset"
+    },
+    {
+      "url": "https://kinoserial.online/assets/index-BFu9VSAr.css",
+      "file": "player-index-BFu9VSAr.css",
+      "bytes": 96825,
+      "sha256": "769d8e1dcf9eab34ceacae848fc6456ec3fdb90c1a848635e6e0bb3cc32aecf6",
+      "type": "text/css",
+      "role": "player-asset"
+    },
+    {
+      "url": "https://kinoserial.online/assets/index-CVDnxLq-.js",
+      "file": "player-index-CVDnxLq-.js",
+      "bytes": 2071525,
+      "sha256": "f0f26a8b25702b554f0be0236ab2bcc4c79175c75f956d13b9853079eadcc28b",
+      "type": "application/javascript",
+      "role": "player-asset"
+    },
+    {
+      "url": "https://kinoserial.online/assets/index-legacy-BGj0QWnX.js",
+      "file": "player-index-legacy-BGj0QWnX.js",
+      "bytes": 2200813,
+      "sha256": "bd14992cb038894619559a4d19ca6265a247eabda553926e32c1c3129cf6a632",
+      "type": "application/javascript",
+      "role": "player-asset"
+    },
+    {
+      "url": "https://kinoserial.online/assets/polyfills-legacy-Ds_7R3FO.js",
+      "file": "player-polyfills-legacy-Ds_7R3FO.js",
+      "bytes": 131167,
+      "sha256": "9b8b6732bda73cd6b4cc42e82f97469e7a83283f547967e2be0c038a985ba9eb",
+      "type": "application/javascript",
+      "role": "player-asset"
+    },
+    {
+      "url": "https://kinoserial.online/loader.js?v=72d01167",
+      "file": "player-loader.js",
+      "bytes": 930937,
+      "sha256": "72d01167a4754e8d185af58f5c83e176f538982dff416330f80fc67c46019f61",
+      "type": "application/javascript",
+      "role": "player-asset"
+    },
+    {
+      "url": "https://msx.zona.ms/assets/icons/logo_zona_180.png",
+      "file": "icon.png",
+      "bytes": 585,
+      "sha256": "9dce44517bbcd6aa6ddb965030e8074df4d7a2eeb56ab6303b8124abf14443db",
+      "type": "image/png",
+      "role": "support"
+    },
+    {
+      "url": "https://msx.zona.ms/assets/icons/logo_zona_384.png",
+      "file": "largeIcon.png",
+      "bytes": 3918,
+      "sha256": "7c8e81814dca241c3c3ac314e827f1034bcb2ee9f0e3b6e97841e7baddb3dc07",
+      "type": "image/png",
+      "role": "support"
+    },
+    {
+      "url": "https://msx.zona.ms/fonts/Roboto.woff2",
+      "file": "Roboto.woff2",
+      "bytes": 39876,
+      "sha256": "394b9cc2a9b0e09429eed08ddbdb0fbe61e25dd22a53c29d79683440e6e9c167",
+      "type": "font/woff2",
+      "role": "support"
+    },
+    {
+      "url": "https://msx.zona.ms/icons.svg",
+      "file": "icons.svg",
+      "bytes": 18379,
+      "sha256": "22ebb4765af42b69ca1318e16a9df8c56cd21584d3e29e78934c64c2ef949739",
+      "type": "image/svg+xml",
+      "role": "support"
+    },
+    {
+      "url": "https://msx.zona.ms",
+      "file": "msx.html",
+      "bytes": 15305,
+      "sha256": "2efcb36f6d3d88e5c143889ec167b12dc289f27120ac832a5fdcb6344530091b",
+      "type": "text/html",
+      "role": "html"
+    },
+    {
+      "url": "https://kinoserial.online/?projectId=1&configId=tv",
+      "file": "player.html",
+      "bytes": 4059,
+      "sha256": "f6bc933ae10aaa7d14828dd71fff1cfb83969d86d3d8029320c7c74aa86c34ef",
+      "type": "text/html",
+      "role": "html"
+    }
+  ]
+}

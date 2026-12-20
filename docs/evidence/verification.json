@@ -1,0 +1,52 @@
+{
+  "checked_on": "2026-11-01",
+  "updated_on": "2026-12-20",
+  "app_id": "org.codex.zona",
+  "repo_version": "1.1.8",
+  "tv_verified_version": "1.1.7",
+  "test_platform": {
+    "model": "LG NANO756QA",
+    "webos": "7.5.7-25",
+    "service_node": "12.21.0"
+  },
+  "playback_1_1_6": {
+    "track_a": {
+      "elapsed_seconds": 19.937,
+      "decoded_frames_added": 477,
+      "audio_decoded_bytes_added": 659498
+    },
+    "track_b": {
+      "elapsed_seconds": 20.062,
+      "decoded_frames_added": 480,
+      "audio_decoded_bytes_added": 663781
+    }
+  },
+  "decoder_resolution": [
+    3840,
+    2160
+  ],
+  "poster_1_1_7": {
+    "visible_home_posters_loaded": 9,
+    "visible_home_fallbacks": 0,
+    "detail_poster_loaded": true,
+    "sample_separate_backdrop_present": false
+  },
+  "full_android_parity": false,
+  "upstream_handler_summary": {
+    "total_registered_in_upstream": 40,
+    "original_web_handlers": 6,
+    "ported_adapter_handlers": 1,
+    "not_ported": 33
+  },
+  "reference_sample": {
+    "synthetic_id": "sample-4k-test-1",
+    "label": "Контрольный тестовый поток 4K",
+    "tracks_checked": 16,
+    "tracks_with_2160p": 2
+  },
+  "observed_4k_profiles": [
+    "track_a (2160p)",
+    "track_b (2160p)"
+  ],
+  "historical_1_1_7_ipk_sha256": "e13d7e5b3b22f2b8ddba36667c4a587dfe2adbee5cba7a689b4e190116b469a4"
+}

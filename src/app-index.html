@@ -1,0 +1,22 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ZONA</title>
+<style>html,body{margin:0;width:100%;height:100%;background:#1e252b;color:#eee;font:32px Arial}#status{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}iframe{position:absolute;inset:0;border:0;width:100%;height:100%}</style></head><body><div id="status">Загрузка ZONA…</div><iframe id="content" style="display:none" allow="autoplay; fullscreen" allowfullscreen></iframe><script>
+(function(){
+ var frame=document.getElementById('content'),status=document.getElementById('status');
+ var bridges=[],timer=null,generation=null;
+ function call(method,callback){
+  var b=new PalmServiceBridge();bridges.push(b);b.onservicecallback=function(raw){var n=bridges.indexOf(b);if(n>=0)bridges.splice(n,1);try{callback(JSON.parse(raw));}catch(e){status.textContent='Ошибка запуска ZONA: '+e.message;}};
+  b.call('luna://org.codex.zona.service/'+method,'{}');
+ }
+ function start(){
+  call('start',function(r){if(!r.returnValue){status.textContent='Не удалось запустить ZONA: '+r.errorText;return;}
+   if(generation!==r.generation){frame.src=r.url;generation=r.generation;}
+   frame.style.display='block';status.style.display='none';frame.focus();
+   if(timer)clearInterval(timer);timer=setInterval(function(){call('ping',function(){});},10000);
+  });
+ }
+ frame.onload=function(){frame.focus();};
+ document.addEventListener('visibilitychange',function(){if(document.hidden){clearInterval(timer);timer=null;}else start();});
+ window.addEventListener('message',function(e){if(e.origin==='http://127.0.0.1:38291' && e.data && e.data.type==='codex-zona-exit')window.close();});
+ try{start();}catch(e){status.textContent='Ошибка запуска ZONA: '+e.message;}
+})();
+</script></body></html>

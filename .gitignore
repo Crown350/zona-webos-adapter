@@ -1,0 +1,29 @@
+# Credentials and local device configuration
+.env
+.env.*
+!.env.example
+*credentials*
+*.pem
+*.key
+*.p12
+tv_access.py
+device*.json
+.ssh/
+# External code, generated bundles and local SDK state
+/vendor/
+/build/
+/dist/
+/node_modules/
+/tool-state/
+*.ipk
+*.apk
+*.dex
+*.so
+# Personal diagnostics and machine-specific caches
+/local/
+*.log
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
